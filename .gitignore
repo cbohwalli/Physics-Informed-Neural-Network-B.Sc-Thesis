@@ -1,0 +1,36 @@
+# Python Bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+.python-version
+venv/
+env/
+
+# Data and results
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed.gitkeep
+
+results/predictions/*
+!results/predictions.gitkeep
+results/saved_fnn/*
+!results/saved_fnn.gitkeep
+results/saved_pinn/*
+!results/saved_pinn.gitkeep
+results/transient_response/*
+!results/transient_response.gitkeep
+
+*.csv
+# Model Weights
+*.pt
+*.pth
+
+# OS/IDE specific
+.vscode/
+.DS_Store
+
+# Build/Analysis artifacts
+.ipynb_checkpoints/
+results/tables/
